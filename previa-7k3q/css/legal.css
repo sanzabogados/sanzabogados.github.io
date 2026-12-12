@@ -1,0 +1,8 @@
+body{margin:0 auto;max-width:750px;padding:0 20px;font-family:Oswald,sans-serif;letter-spacing:1px;line-height:1.7;color:#000;background:#fff}
+a{color:inherit}
+.marca{display:block;font-weight:700;font-size:38px;letter-spacing:6px;text-decoration:none;padding:25px 0;border-bottom:8px solid #ea5143}
+.volver{font-weight:700;font-size:18px}
+h1{font-weight:400;font-size:36px;letter-spacing:3px;text-transform:uppercase}
+h2{font-size:20px}
+mark{background:#ffe866}
+footer{border-top:1px solid #ddd;margin-top:50px;font-size:14px}

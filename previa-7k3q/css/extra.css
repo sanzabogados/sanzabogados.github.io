@@ -1,0 +1,26 @@
+.mapa{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;height:417px;background:#f9f9f9;font-family:Oswald,sans-serif;letter-spacing:1px;text-align:center;padding:16px;box-sizing:border-box}
+.mapa button{font:700 18px "Open Sans",sans-serif;background:#fff;border:2px solid #000;border-radius:40px;padding:14px 26px;cursor:pointer}
+.mapa p{margin:0;font-size:15px}
+.mapa a{color:inherit}
+.enlaces-legales a{color:inherit}
+.code-component-container iframe{width:100%}
+@media(min-width:651px){.mapa,.code-component-container iframe{width:1050px;max-width:calc(100vw - 40px)}}
+@media(max-width:650px){.textnormal>.prefix{display:block!important;text-align:center}}
+.cita{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;width:100%}
+.cita-btn{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:220px;min-height:60px;padding:8px 32px;border:2px solid #000;border-radius:40px;background:#fff;color:#000;font:700 22px "Open Sans",sans-serif;text-decoration:none}
+.cita-btn:hover,.cita-btn:focus-visible{background:#000;color:#fff}
+.cita-bloque{padding:0 16px;margin:24px 0 48px;box-sizing:border-box;clear:both}
+.menu-movil{display:none}
+@media(max-width:650px){
+.menu-movil{display:block;position:absolute;top:12px;right:12px;z-index:100000;font-family:Oswald,sans-serif;letter-spacing:1px}
+.menu-movil summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin-left:auto;background:#fff}
+.menu-movil summary::-webkit-details-marker{display:none}
+.menu-movil summary span,.menu-movil summary span::before,.menu-movil summary span::after{content:"";display:block;width:26px;height:3px;background:#000}
+.menu-movil summary span{position:relative}
+.menu-movil summary span::before,.menu-movil summary span::after{position:absolute;left:0}
+.menu-movil summary span::before{top:-8px}
+.menu-movil summary span::after{top:8px}
+.menu-movil nav{background:#fff;border-top:4px solid #ea5143;box-shadow:0 6px 20px rgba(0,0,0,.2);min-width:210px}
+.menu-movil nav a{display:block;padding:14px 20px;font-size:18px;color:#000;text-decoration:none}
+.menu-movil nav a[aria-current]{font-weight:700}
+}
